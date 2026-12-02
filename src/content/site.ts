@@ -251,7 +251,7 @@ export const site = {
     legalName: "SWACA Clean & Care",
     tagline: "CLEAN & CARE",
     description: "Laundry cucian, handuk, dan perlengkapan operasional untuk hospitality dan bisnis.",
-    url: "https://swacacleancare.com/",
+    url: "https://www.swacacleancare.com/",
     locale: "id-ID",
     logoAlt: "Logo SWACA Clean & Care",
   },

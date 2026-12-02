@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "swacacleancare\\.com|.*\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.swacacleancare.com/:path*",
+      "permanent": true
+    }
+  ]
+}
